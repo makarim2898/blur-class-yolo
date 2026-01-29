@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['AF_SENSOR_HIJAU', 'AF_SENSOR_PUTIH', 'OIL_LEVEL_GUIDE_ATAS', 'OIL_LEVEL_GUIDE_BAWAH']
+
+roboflow:
+  workspace: trial-ebq1w
+  project: c4m_4
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/trial-ebq1w/c4m_4/dataset/2
